@@ -1,0 +1,10 @@
+index.html  html CopiarEditar <!DOCTYPE html> <html lang="es">
+     <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+        <title>Sistema de Gestión de Turnos</title> <link rel="stylesheet" href="estilos.css" /> 
+    </head> <body> <header> <h1>Gestión de Empleados y Turnos</h1> </header>   
+        <main> <section class="formulario"> <h2>Asignar Turno</h2> <form id="turnoForm"> 
+            <input type="text" placeholder="Nombre del empleado" required /> <input type="date" required /> 
+            <input type="time" required /> <input type="time" required /> 
+            <button type="submit">Guardar</button> </form> </section>   
+            <section class="lista"> <h2>Turnos Asignados</h2> <ul id="listaTurnos"></ul> 
+</section> </main>   <script src="app.js"></script> </body> </html>
